@@ -1,6 +1,6 @@
 
 // Student name
-const myName = "Joshua GabrielleDomingo";
+const myName = "Joshua Gabrielle Domingo";
 
 // Modified greeting function
 const greet = (name) => {
